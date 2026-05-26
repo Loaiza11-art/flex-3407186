@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    font-family: 'Montserrant', sans-serif;
+    background-color: #fff;
+}
+
+.container{
+    width: 90%;
+    height: 70%;
+    border: 2px solid #000;
+    border-radius: 10px;
+    margin: 20px 20px;
+    display: flex;
+    flex-direction: row;
+}
+
+.horas{
+    border-right  : 1px solid #000;
+    width: 20%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.hora{
+    text-align: center;
+    padding-top: 35px;
+    padding-bottom:35px;   
+    border-bottom: #000 1px dashed;
+
+}
+
+.hora:nth-child(6){
+    border-bottom:none;
+}
+
+.hora:nth-child(1){
+    border-top: 1px dashed #000;
+}
+
+.dias{
+    width: 80%;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+}
+
+.dia{
+    border-right: 1px solid #000;
+    flex-grow: 1;
+}
+
+.hora:nth-child(5){
+    border-right: none;
+}
+
+.encabezado{
+    border-bottom: 1px dashed #000;
+    text-align: center;
+    padding-top: 24px;
+    padding-bottom:24px ;
+}
+
+.Ingles{
+    position: relative;
+    top: 5px;
+    background-color: rgb(135, 170, 223);
+    border-radius: 10px;
+    width: 95%;
+    height: 255px;
+    margin: 0 auto;
+    border: #000 solid 1px;
+    padding: 9px    ;
+
+    text-align: right ;
+}
+
+.tt1{
+    margin:30px 30px 0px 40px ;
+}
+.imgingles{
+    display: block;
+    width: 90px;
+    height: 90px;
+    border-radius: 200px;
+    border:1px solid #000 ;
+    margin-top: -55px;
+}
+
+.tx1{
+    margin-top: 5px;
+    text-align: left;
+}
+
+.Base_De_Datos{
+    position: relative;
+    top: 17px;
+    background-color: rgb(135, 170, 223);
+    border-radius: 10px;
+    width: 95%;
+    height: 255px;
+    margin: 0 auto;
+    border: #000 solid 1px;
+    padding: 9px;
+}
+
+.tt2{
+    margin:30px 0px 0px 90px ;
+}
+
+.imgfundamentos{
+    display: block;
+    width: 90px;
+    height: 90px;
+    border-radius: 200px;
+    border:1px solid #000 ;
+    margin-top:-70px;
+}
+
+.imghtml{
+    display: block;
+    width: 90px;
+    height: 90px;
+    border-radius: 200px;
+    border:1px solid #000 ;
+    margin-top: -85px;
+}
+
+.tt3{
+    margin:30px 0px 0px 100px ;
+}
+
+.tt4{
+    margin:30px 30px 0px 90px ;
+
+}
+
+.Comunicación{
+    position: relative;
+    top: 270px;
+    background-color: rgb(174, 231, 228);
+    border-radius: 10px;
+    width: 95%;
+    height: 255px;
+    margin: 0 auto;
+    border: #000 solid 1px;
+    padding: 9px;
+}
+
+.imgcomu{
+    display: block;
+    width: 90px;
+    height: 90px;
+    border-radius: 200px;
+    border:1px solid #000 ;
+    margin-top: -50px;
+}
